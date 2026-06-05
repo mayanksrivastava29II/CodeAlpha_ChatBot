@@ -1,0 +1,50 @@
+# Task 4 - Basic Chatbot
+# made by Mayank Srivastava
+# ProjectCodeAlpha
+
+def get_reply(msg):
+    if msg == "hello":
+        return "Hi!"
+    elif msg == "hi":
+        return "Hello"
+    elif msg == "how are you":
+        return "I'm fine,thanks"
+    elif msg == "who are you":
+        return "i am a basic chatbot made with python launguage"
+    elif msg == "who made you":
+        return "I was made by Mayank Srivastava"
+    elif msg == "good morning":
+        return "Good morning"
+    elif msg == "good Night":
+        return "Good Night "
+    elif msg == "thanks" or msg == "thank you":
+        return "your welcome"
+    elif msg == "Close the chat":
+        return "type bye to exit"
+    elif msg == "bye" or msg == "bye bye":
+        return "bye bye"
+    else:
+        return "sorry i dont understand that"
+
+
+print("==================================")
+print("      BASIC PYTHON CHATBOT")
+print("==================================")
+print("type bye to exit")
+print()
+
+while True:
+    user = input("You: ")
+    user = user.strip().lower()
+
+    if user == "":
+        print("Bot: please say something")
+        print()
+        continue
+
+    reply = get_reply(user)
+    print("Bot:", reply)
+    print()
+
+    if user == "bye" or user == "bye bye":
+        break
